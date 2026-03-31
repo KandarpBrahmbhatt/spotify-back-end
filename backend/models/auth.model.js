@@ -16,6 +16,16 @@ const authSchema = new mongoose.Schema({
         type: String,
         enum: ['admin', 'customer'],
         default: "customer"
+    },
+    resetOtp: {
+        type: String
+    },
+    OtpExpires: {
+        type: Date
+    },
+    isOtpVerifed: {
+        type: Boolean,
+        default: false
     }
 }, {
     timestamps: true
